@@ -11,7 +11,7 @@ Digital twin of the Intel 4040 and the MCS-40 chip set (1974), built on [MCS4-Tw
 
 **In progress – nothing to run here yet.** This repository is being set up. Until the first release, everything lives in the parent project:
 
-➡️ **[MCS4-Twin](https://github.com/artkeller/MCS4-Twin)** – the Intel 4004 and the MCS-4 chip set: a cycle-counted emulator in Python and C++ for ESP32, three calculator firmwares in commented original assembly, a mini lab with data-bus slow motion, a design study and the history, in English, German and Japanese. Project page: https://artkeller.github.io/MCS4-Twin/
+**[MCS4-Twin](https://github.com/artkeller/MCS4-Twin)** – the Intel 4004 and the MCS-4 chip set: a cycle-counted emulator in Python and C++ for ESP32, three calculator firmwares in commented original assembly, a mini lab with data-bus slow motion, a design study and the history, in English, German and Japanese. Project page: https://artkeller.github.io/MCS4-Twin/
 
 ## Why a project of its own
 
